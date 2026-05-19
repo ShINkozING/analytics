@@ -1,0 +1,9 @@
+/.DS_Store
+/.cursor
+/.env
+/.venv
+/.vscode
+/BACKUP_INFO.txt
+/__pycache__
+/local_project
+/local_project.zip
